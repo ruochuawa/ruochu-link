@@ -1,0 +1,10 @@
+{
+  "name": "ruochu-link",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/link.test.mjs test/qr.test.mjs",
+    "preview": "node local-server.mjs"
+  }
+}

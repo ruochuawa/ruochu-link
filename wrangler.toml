@@ -1,0 +1,17 @@
+name = "ruochu-link"
+main = "src/index.js"
+compatibility_date = "2025-03-01"
+
+routes = [
+  { pattern = "link.ruochu.wiki", custom_domain = true }
+]
+
+[vars]
+SITE_DOMAIN = "link.ruochu.wiki"
+MAX_VAULT_KB = "256"
+
+# 部署前需先在 Cloudflare 创建 D1 数据库并填入 database_id（未经用户同意前不执行）
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "ruochu-link-db"
+# database_id = "待创建后填入"
